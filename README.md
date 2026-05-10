@@ -3,8 +3,7 @@ I'm Matt, a Computer Science student at **Keele University** and a Robotics enth
 
 I have been teaching myself the skills required to develop custom hardware for my robotics projects. This repository documents the evolution of a platform that began as a foundational Instructables design but has since undergone significant engineering redesigns to meet more demanding operational requirements. The transition to a redesigned core and the integration of a full sensor suite is currently the primary focus of the active design roadmap.
 
-**Project Evolution & Engineering Challenges**
-To evolve the platform beyond its original scope, I am working through the following engineering challenges:
+**Project Evolution & Engineering Challenges**: To evolve the platform beyond its original scope, I am working through the following engineering challenges:
 
 **Mechanical Engineering**: Redesigning 3D-printed components to improve chassis integrity and accommodate specific hardware constraints, including a custom-engineered battery mounting system.
 
